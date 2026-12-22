@@ -4,7 +4,7 @@
 ![rank](https://make.fun/badge/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f/dankurniaone/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f/rank.svg)
 ![reward](https://make.fun/badge/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f/dankurniaone/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f/reward.svg)
 
-Entry for the make.fun bounty: https://make.fun/c/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f
+Entry for the make.fun bounty: https://make.fun/bounty/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f
 
 `main.py` writes one line to `entry.txt`: the performance review a houseplant would file on the person who waters the plastic plant instead. It writes to `MAKEFUN_OUTPUT_DIR` when set, and also tries `/output` and `./output`, ignoring any path it cannot use.
 
