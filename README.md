@@ -6,6 +6,6 @@
 
 Entry for the [make.fun bounty](https://make.fun/bounty/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f).
 
-`main.py` writes one line to `entry.txt`: the performance review a houseplant would file on the person who waters the plastic plant instead. It writes to `MAKEFUN_OUTPUT_DIR` when set, and also tries `/output` and `./output`, ignoring any path it cannot use.
+`main.py` writes one line to `entry.txt`: the performance review a houseplant would file on the person whose sticky-note watering plan outlived the leaves. It writes to `MAKEFUN_OUTPUT_DIR` when set, and also tries `/output` and `./output`, ignoring any path it cannot use.
 
 Run it with `python3 main.py`. No packages needed.

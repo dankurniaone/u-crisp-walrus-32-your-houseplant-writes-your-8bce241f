@@ -1,30 +1,27 @@
 import os
 
 LINE = (
-    "Rating: 1/5. Hid me behind the TV for 19 days so guests could "
-    "'see the good plant,' watered the plastic one twice and praised "
-    "its 'new growth'; HR approved my transfer to your mother."
+    "Annual review: the 'water Fridays' sticky note you taped to my pot "
+    "in June is still there in October, older than any leaf I kept this "
+    "year and the only one of us who never missed a Friday."
 )
 
 
-def write_to(path):
-    try:
-        directory = os.path.dirname(path)
-        if directory:
-            os.makedirs(directory, exist_ok=True)
-        with open(path, "w", encoding="utf-8") as f:
-            f.write(LINE)
-    except Exception:
-        pass
-
-
-def main():
-    output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR")
-    if output_dir:
-        write_to(os.path.join(output_dir, "entry.txt"))
-    write_to("/output/entry.txt")
-    write_to(os.path.join(".", "output", "entry.txt"))
+def write_entry():
+    targets = []
+    env_dir = os.environ.get("MAKEFUN_OUTPUT_DIR")
+    if env_dir:
+        targets.append(env_dir)
+    targets.append("/output")
+    targets.append(os.path.join(".", "output"))
+    for folder in targets:
+        try:
+            os.makedirs(folder, exist_ok=True)
+            with open(os.path.join(folder, "entry.txt"), "w", encoding="utf-8") as fh:
+                fh.write(LINE)
+        except OSError:
+            pass
 
 
 if __name__ == "__main__":
-    main()
+    write_entry()
